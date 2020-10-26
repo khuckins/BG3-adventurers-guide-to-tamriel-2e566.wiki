@@ -74,7 +74,7 @@ for 3 turns.
 
 ##### Hlaalu
 - Charisma +1
-Persuasion Proficiency
+- Persuasion Proficiency
 
 ##### Redoran
 - Strength +1
