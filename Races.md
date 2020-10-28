@@ -61,7 +61,7 @@ for 3 turns.
 - Beast Tongue Passive
   - Speak to animals without casting a spell! (Untested)
 - Action: Natural Shapeshifter
-  - Transform into a Boar for 5 turns, once per long rest (Status will say you are transformed until you rest. It is lying)
+  - Transform into a Creature(Choice of Boar, Bear, Wolf, Giant Spider, Cat, Raven, Giant Badger, Crab, and Rat) for 5 turns, once per long rest (Status will say you are transformed until you rest. It is lying)
 
 #### Dunmer
 - Wisdom +1
