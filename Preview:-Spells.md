@@ -1,3 +1,144 @@
+# Spells
+Adventurer's Guide to Tamriel comes with several spells. Some of them are variations on existing spells, others are entirely new. Each falls under one of six Spell Schools: Alteration, Conjuration, Destruction, Illution, Mysticism, and Restoration.
+
+## Alteration
+### Cantrips
+***Buoyancy***
+- Range: Self
+- Status: Buoyant
+  - Duration: 9 turns
+  - Treat shallow water as if you were walking on ground
+  - Your have increased swimming speed (Swimming Speed is unimplemented currently in BG3, so this is unimplemented)
+
+***Candlelight***
+- Range: Self
+- Status: Candlelight
+  - Duration: 9 turns
+  - A light follows you
+  - Unlocks action to dismiss light
+
+***Fortify***
+- Range: Self
+- Status: Fortified
+  - Duration: 1 turn
+  - +1d4 Temporary HP
+  - Advantage on Wisdom Saving Throws
+
+***Vero's Knock***
+- Range: 18m
+- Area: 6m
+- Distracts enemies nearby
+
+### 1st Level Spells
+***Barrier***
+- Range: Melee Weapon range
+- Status: Barrier
+ -- Duration: 3 turns
+  - +5 AC
+  - Protection from Magic Missile
+
+***Burdening Touch***
+- Range: Melee Weapon range
+- Status: Burden
+  - Duration: 3 turns
+  - Lowers movement to 3m
+
+***Doorjam*** (Not complete)
+- Range: Melee Weapon range
+- Lock's target container or door
+
+*** Feather***
+- Range: Self
+- Status: Feather
+  - Duration: 9 turns
+  - Proficiency in Athletics
+  - +5m Movement Speed
+
+***Gust Form***
+- Range: 9m
+- Status: Gust Form
+  - Duration: 1
+  - Bonus to hit: 1d6
+
+***Magesoap***
+- Range: Melee Weapon range
+- Regain 1HP
+- Status: Magesoap
+  - Duration: 18 turns
+  - Advantage on Charisma checks
+
+***Oakflesh*** (Not complete)
+- Range: Melee Weapon range
+- Status: Oakflesh
+  - Duration: 9 turns
+  - Override Minimum AC to 15
+  - Vulnerability to Fire
+
+***Sanction***
+- Range: 9m
+- Status: Sanction
+  - Duration: 3 turns
+  - Whenever afflicted creature deals damage, it takes 3d4 Radiant damage.
+
+***Stonefist***
+- Range: Self
+- Status: Stonefist
+  - Duration: Self
+  - Unlocks ability: Pummel
+    - Unarmed attack with additional 2d6+1+Strength Modifier, Bludgeoning damage.
+
+## Conjuration
+### Cantrips
+*** Azura's Rain***
+- Range: 18m
+- Area: 3m
+- Saving Throw: Dexterity
+- AOE Damage: 1d4 Radiant
+- Direct Damage: 1d4 Fire
+
+*** Mehrune's Smoke***
+- Range: 9m
+- Area: 5m
+- Creatures Darkness Cloud
+
+***Meridia's Grasp***
+- Range: 3m
+- Damage: 1d6 radiant damage
+- Status: Meridia's Grasp
+  - Duration: 1 turn
+  - The next creature to attack the afflicted creature gains 1d6/2 temporary HP
+
+### 1st Level Spells
+***Clannfear's Nose***
+- Range: Self
+- Status: Clannfear's Nose
+  - Advantage on Perception and Survival Skills
+
+***Coldharbor's Rain***
+- Range: 30m
+- Area: 12m
+- Saving Throw: Dexterity
+- Successful damage: 24d Acid damage, Status Effect
+- Fail damage: 2d4/2 Acid damage
+- Status: Splash of Coldharbor
+  - Duration: 3 turns
+  - Saving Throw: Constitution
+  - 1d4 Acid damage at the end of each turn 
+
+***Empathy***
+- Range: Self
+- Status: Empathy
+  - Duration: 18 turns
+  - Proficiency in Insight
+
+***Watcher***
+- Range: 9m
+- Status: Watcher
+  - Duration: 1 turn
+  - Resistance: Necrotic damage
+  - Bonus 2d6 Psychic damage to attacks
+  - Creatures attacking afflicted creature have disadvantage to hit
+
 ## Destruction
 ### Cantrips
 **Fleabite**
