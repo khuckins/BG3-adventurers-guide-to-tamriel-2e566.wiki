@@ -216,6 +216,63 @@ Adventurer's Guide to Tamriel comes with several spells. Some of them are variat
   - Decrease Max HP 1d4
   - Duration: 5 turns
 
+## Illusion
+### Cantrips
+**Earwig**
+- Range: 18m
+- Bonus Action
+- Apply Status: Earwig
+  - Duration: 18 turns
+  - Disadvantage: Perception
+
+**Magelight**: Renamed "Light" spell
+
+**Psychic Shock**
+- Range: 30m
+- Saving Throw: Intelligence
+- Damage: 1d6 Psychic
+- Status: Psychic Shock
+  - Duration: 1 turn
+  - Disadvantage on Attack Rolls
+
+**Silent Portal** (This will eventually have heavy changes)
+- Range: Self
+- Status: Silent Portal
+  - Duration: 9 turns
+  - Advantage: Stealth
+### 1st Level Spells
+**Chameleon**
+- Range: Melee Range
+- Concentration
+- Status: Chameleon
+  - Duration: 18 turns
+  - Advantage: Stealth
+  - Proficiency Bonus: Stealth
+
+**Eye-Maze**
+- Range: Self
+- Status: Eyemaze
+  - Duration: 4 turns
+  - AC +1
+  - Proficiency Bonus: Stealth
+
+**Sheogorath's Cackle**: Renamed Tasha's Hideous Laughter
+
+**Misdirected Mark**
+- Range: 9m
+- Ranged Spell Attack
+- Damage: 4d6 Psychic
+- Status(Target): Misdirected Mark
+  - Disadvantage on attack rolls against all targets that aren't tagged with Misdirected Mark "He Did It"
+- Status(Ally): He Did It!
+
+**Muffle**
+- Range: 9m
+- Status: Muffled
+  - Advantage: Stealth
+  - Advantage: Slight of Hand
+  - Cannot cast Verbal spells
+
 ## Mysticism
 ### Cantrips
 **Mental Interference**
