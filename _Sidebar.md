@@ -6,8 +6,8 @@
   - Fighter
   - Healer
   - Knight
-  - Mage
-  - [Monk](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Class:-Mage)
+  - [Mage](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Class:-Mage)
+  - Monk
   - Ranger
   - Rogue
 - [Birthsigns](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Birthsigns)
