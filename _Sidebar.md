@@ -1,5 +1,15 @@
 - [Races](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Races)
-- Classes
+- [Classes](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Classes)
+  - Barbarian
+  - Bard
+  - Conjurer
+  - Fighter
+  - Healer
+  - Knight
+  - Mage
+  - [Monk](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Class:-Mage)
+  - Ranger
+  - Rogue
 - [Birthsigns](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Birthsigns)
 - [Spells](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Spells)
   - [Alteration](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Spells:-Alteration)
