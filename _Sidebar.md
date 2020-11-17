@@ -8,8 +8,9 @@
   - Knight
   - [Mage](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Class:-Mage)
   - Monk
-  - Ranger
-  - Rogue
+  - [Ranger](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Class:-Ranger)
+  - [Rogue](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Class:-Rogue)
+    - [Nightblade](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Subclass:-Nightblade)
 - [Birthsigns](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Birthsigns)
 - [Spells](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Spells)
   - [Alteration](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Spells:-Alteration)
