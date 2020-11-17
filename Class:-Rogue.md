@@ -1,2 +1,2 @@
 # Rogue
-Rogues in AGTT are nearly identical to their Vanilla 5e counterparts. The Arcane Trickster subclass has been replaced with the Nightblade.
+Rogues in AGTT are nearly identical to their Vanilla 5e counterparts. The Arcane Trickster subclass has been replaced with the [Nightblade](https://github.com/khuckins/BG3-adventurers-guide-to-tamriel-2e566/wiki/Subclass:-Nightblade).
